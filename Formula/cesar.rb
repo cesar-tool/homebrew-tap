@@ -5,20 +5,20 @@
 class Cesar < Formula
   desc "Your coding agents' conversations on every machine, and a shared brain for your team"
   homepage "https://getcesar.dev"
-  version "0.2.0-beta.2"
+  version "0.2.0-beta.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cesar-tool/cesar/releases/download/v0.2.0-beta.2/cesar_darwin_amd64.tar.gz"
-      sha256 "89ed45a7777a53eec43a0d7468079ba5644d464d383b52ba873b0908c36e9e14"
+      url "https://github.com/cesar-tool/cesar/releases/download/v0.2.0-beta.3/cesar_darwin_amd64.tar.gz"
+      sha256 "bc9620724973587d95cf673d05585f7dae29388c596c2bd560648fbc499dc978"
 
       define_method(:install) do
         bin.install "cesar"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cesar-tool/cesar/releases/download/v0.2.0-beta.2/cesar_darwin_arm64.tar.gz"
-      sha256 "0e698a2c4c82b9535f88e15b206f4a83c3570d54bb908b5b16c07d65a0480421"
+      url "https://github.com/cesar-tool/cesar/releases/download/v0.2.0-beta.3/cesar_darwin_arm64.tar.gz"
+      sha256 "c6a5a39124156554662f678379f7c66d193cb5ee41ee640eb0b7c9a082603b9f"
 
       define_method(:install) do
         bin.install "cesar"
@@ -28,15 +28,15 @@ class Cesar < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cesar-tool/cesar/releases/download/v0.2.0-beta.2/cesar_linux_amd64.tar.gz"
-      sha256 "1a98b4a80ba805968f74013d66789920cb994474438157491dcf58b3bc83c4eb"
+      url "https://github.com/cesar-tool/cesar/releases/download/v0.2.0-beta.3/cesar_linux_amd64.tar.gz"
+      sha256 "ef91b9c1fb2fac6a516875e4c8f940f8353828160fba58c99d9b31c23c6d1252"
       define_method(:install) do
         bin.install "cesar"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cesar-tool/cesar/releases/download/v0.2.0-beta.2/cesar_linux_arm64.tar.gz"
-      sha256 "5efa10e7126096847509c1a7fddd9963ffd4a30eef4fd28622e0d306b7fcf6b7"
+      url "https://github.com/cesar-tool/cesar/releases/download/v0.2.0-beta.3/cesar_linux_arm64.tar.gz"
+      sha256 "c0215b23f9d07c0d9eb90eed48bf2da3320390343d6d44a2971219bc8442841f"
       define_method(:install) do
         bin.install "cesar"
       end
